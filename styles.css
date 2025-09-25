@@ -1,0 +1,88 @@
+body {
+    background-color: #111;
+}
+
+.calculator {
+    background-color: #333;
+    height: 420px;
+    width: 220px;
+    margin: auto;
+    margin-top: 40px;
+}
+
+h1, h2, h3, p {
+    color: #FFF;
+    font-family: 'Courier New';
+    padding-top: 15px;
+    margin: 0px;
+}
+
+h1 {
+    font-size: 30px;
+    text-align: center;
+    font-weight: 1000;
+    padding-bottom: 15px;
+}
+
+h2, h3 {
+    margin-left: 20px;
+}
+
+h3 {
+    font-size: 15px;
+}
+
+
+#operator {
+    color: #FFF;
+    font-family: 'Courier New';
+    font-weight: 700;
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 20px;
+}
+
+#container {
+    text-align: center;
+}
+
+.each-button {
+    background-color: #666;
+    border-style: solid;
+    border-radius: 100px;
+    border-color: #666;
+    height: 30px;
+    width: 30px;
+    margin: 5px;
+    color: #FFF;
+    font-weight: 700;
+    font-family: 'Courier New';
+    
+
+    transition-duration: 0.2s;
+} 
+
+.each-button:hover {
+    background-color: #999;
+    border-color: #999;
+}
+
+.c-button {
+    background-color: #b4430f;
+    border-style: solid;
+    border-radius: 100px;
+    border-color: #b4430f;
+    height: 30px;
+    width: 30px;
+    margin: 5px;
+    color: #FFF;
+    font-weight: 700;
+    font-family: 'Courier New';
+
+    transition-duration: 0.2s;
+} 
+
+.c-button:hover {
+    background-color: #d56734;
+    border-color: #d56734;
+}
